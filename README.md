@@ -1,3 +1,4 @@
+# This is a custom keymap variant.  Its the same as the keymap picture below but without combos/caps word
 
 # My shops https://keyboard-hoarders.com // https://keyboardhoarders.etsy.com
 # Now change the keymap using ZMK.studio 
